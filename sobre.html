@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Como funciona · GRpromo</title><meta name="description" content="Como o GRpromo encontra promoções reais.">
+<meta property="og:title" content="Como funciona · GRpromo"><meta property="og:description" content="Como o GRpromo encontra promoções reais.">
+<meta property="og:image" content="img/promobo_perfil_1080.png">
+<link rel="icon" href="img/promobo_icone.png"><link rel="stylesheet" href="estilo.css"></head><body>
+<header><div class="topo"><a href="index.html"><img src="img/promobo_icone.png" alt="Promobô"></a>
+<a class="marca" href="index.html">GR<span>promo</span></a>
+<div class="lema">Ofertas reais, conferidas pelo histórico de preço.</div>
+<a class="btn" href="https://t.me/grpromot" target="_blank" rel="noopener">Entrar no canal do Telegram</a></div></header>
+<main><h1>Como o GRpromo funciona</h1>
+<p>O <b>Promobô</b>, nosso robô, acompanha o preço de milhares de produtos de lojas do Brasil e guarda o histórico.</p>
+<p>Uma oferta só aparece aqui quando o preço cai de verdade: pelo menos 20% abaixo do preço normal do produto.
+O selo <b>REAL</b> indica que o desconto foi conferido no nosso histórico. Sem o selo, o desconto é o informado pela loja.</p>
+<p>Você toca em <b>&#128274; Ver oferta na loja</b> e vai direto para o site oficial da loja, por conexão segura (https). O pagamento e a entrega são feitos pela própria loja, com a segurança dela. O GRpromo nunca pede seus dados.</p>
+<p>As ofertas chegam primeiro no nosso <a href="https://t.me/grpromot" target="_blank" rel="noopener">canal do Telegram</a>.</p></main>
+<footer><div><p><b>Transparência:</b> os links deste site são links de afiliado. Quando você compra por eles,
+o GRpromo pode receber uma comissão da loja, sem custo extra para você. Preços e estoque podem mudar a qualquer
+momento; confira sempre no site da loja. Oferta válida enquanto durarem os estoques.</p>
+<p><a href="sobre.html">Como funciona</a> · <a href="https://t.me/grpromot" target="_blank" rel="noopener">Telegram</a> ·
+<a href="https://www.instagram.com/grpro_mo/" target="_blank" rel="noopener">Instagram</a></p></div></footer>
+<script>
+document.querySelectorAll('.filtros button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.filtros button').forEach(x=>x.classList.remove('ativo'));b.classList.add('ativo');
+ const l=b.dataset.loja;document.querySelectorAll('.card').forEach(c=>c.style.display=(!l||c.dataset.loja===l)?'':'none');});
+</script></body></html>
