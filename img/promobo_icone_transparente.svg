@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 200 200">
+<g transform="translate(100 104) scale(0.86) translate(-100 -100)">
+  <line x1="100" y1="58" x2="100" y2="36" stroke="#111111" stroke-width="6" stroke-linecap="round"/>
+  <g transform="rotate(-15 100 28)"><path d="M84 19 H108 L117 28 L108 37 H84 Z" fill="#E11D48"/><circle cx="109" cy="28" r="2.8" fill="#fff"/></g>
+  <rect x="48" y="58" width="104" height="84" rx="28" fill="#111111"/>
+  <rect x="61" y="73" width="78" height="46" rx="19" fill="#2c2c2c"/>
+  <circle cx="83" cy="96" r="9.5" fill="#FFD400"/><circle cx="117" cy="96" r="9.5" fill="#FFD400"/>
+  <circle cx="86" cy="93" r="3" fill="#fff"/><circle cx="120" cy="93" r="3" fill="#fff"/>
+  <path d="M85 127 q15 11 30 0" stroke="#FFD400" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+  <rect x="64" y="146" width="72" height="42" rx="15" fill="#111111"/>
+  <text x="100" y="175" text-anchor="middle" font-family="Segoe UI Black,Segoe UI" font-weight="900" font-size="23" fill="#FFD400">GR</text>
+  <line x1="136" y1="160" x2="150" y2="150" stroke="#111111" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="160" cy="140" r="14" fill="#fff" fill-opacity=".35" stroke="#111111" stroke-width="6"/>
+</g></svg>
