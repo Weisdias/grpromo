@@ -167,16 +167,17 @@ aside{overflow:hidden}#fl{overflow-x:hidden}
 
 /* 27/12 Wesley: faixa "Veja em uso" (em_uso.py). Desligar: python em_uso.py desligar */
 .usos{max-width:1560px;margin:0 auto;padding:24px 24px 0;width:100%}.usos h2{margin:0 0 14px;font-size:24px;font-weight:900}
-.uf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.uf{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:16px}
 .uv{position:relative;display:block;width:100%;height:430px;border:0;padding:0;background:#111;cursor:pointer;overflow:hidden}
-.card .uv img{padding:0;object-fit:cover;object-position:50% 62%}
+.uv::before{content:"";position:absolute;inset:-24px;background:var(--p) center/cover;filter:blur(18px) brightness(.85)}
+.card .uv img{padding:0;object-fit:contain}
 .vt{position:absolute;left:10px;bottom:10px;background:var(--amarelo);color:var(--preto);font:800 14px "Segoe UI",system-ui,sans-serif;padding:8px 14px;border-radius:99px;box-shadow:0 4px 12px rgba(0,0,0,.3)}
 .ub{padding:10px 14px 14px;display:flex;flex-direction:column;gap:3px}.ub h3{margin:0;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ub strong{font:900 23px Bahnschrift,"Segoe UI",sans-serif;margin-bottom:8px}
 .jan{border:0;padding:0;width:min(380px,90vw);max-height:96vh;max-height:96dvh;border-radius:24px;overflow:hidden;background:#fff;color:var(--preto)}
-.jan::backdrop{background:rgba(0,0,0,.72)}.jan video{display:block;width:100%;height:min(600px,62vh);object-fit:cover;object-position:50% 70%;background:#111}
+.jan::backdrop{background:rgba(0,0,0,.72)}.jan video{display:block;width:100%;height:min(660px,66vh);object-fit:contain;background:#111}
 .jan .ub{padding:14px 18px 8px}.jan h3{font-size:19px;white-space:normal}.jan strong{font-size:30px}.jan .btn{font-size:16px;padding:13px}
 .jan small{display:block;text-align:center;color:#666;font-size:11.5px;padding:0 18px 12px}
 .jx{position:absolute;right:12px;top:12px;z-index:2;width:44px;height:44px;border:0;border-radius:50%;background:var(--preto);color:#fff;font:700 24px/1 "Segoe UI",sans-serif;cursor:pointer}
 @media(max-width:860px){.usos{padding:16px 0 0 12px}.usos h2{font-size:21px}.uf{display:flex;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;gap:12px;padding:0 12px 10px 0}
-.uf::-webkit-scrollbar{display:none}.uso{flex:0 0 172px;scroll-snap-align:start}.uv{height:300px}}
+.uf::-webkit-scrollbar{display:none}.uso{flex:0 0 172px;scroll-snap-align:start}.uv{height:306px}}
