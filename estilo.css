@@ -144,3 +144,23 @@ aside.open{transform:none}
 @media(prefers-reduced-motion:reduce){
 *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+/* 27/12 Wesley: filtro a esquerda, desce com a pagina, sem barra de rolagem; categorias so no filtro; robo novo do Reels */
+.chips{display:none}
+.logo .mk,.hero .mb{background-image:url(img/promobo_novo.webp)}
+.logo .mk{background-image:url(img/promobo_selo.png)}
+#fl .fg:last-of-type{position:static;margin:0;padding:12px 0 16px}.clr{position:static}
+.btn::after{margin-left:6px}
+.fg label span{display:block}.fg label span::first-letter{text-transform:uppercase}
+.hero .mb{height:270px;background-position:center bottom}
+@media(min-width:861px){
+.wrap{grid-template-columns:270px minmax(0,1fr)}
+aside{position:static;height:auto;max-height:none;overflow:visible;display:block;padding:6px 18px 18px}
+#fl{display:block;overflow:visible}
+.fg label{font-size:13px;line-height:1.25}.fg label span{min-width:0;overflow-wrap:anywhere}
+.fg input{min-width:0}.clr{position:static}
+}
+@media(max-width:860px){
+.hero .mb{width:92px;height:112px;top:2px}
+aside{overflow:hidden}#fl{overflow-x:hidden}
+}
