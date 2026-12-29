@@ -181,3 +181,16 @@ aside{overflow:hidden}#fl{overflow-x:hidden}
 .jx{position:absolute;right:12px;top:12px;z-index:2;width:44px;height:44px;border:0;border-radius:50%;background:var(--preto);color:#fff;font:700 24px/1 "Segoe UI",sans-serif;cursor:pointer}
 @media(max-width:860px){.usos{padding:16px 0 0 12px}.usos h2{font-size:21px}.uf{display:flex;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;gap:12px;padding:0 12px 10px 0}
 .uf::-webkit-scrollbar{display:none}.uso{flex:0 0 172px;scroll-snap-align:start}.uv{height:306px}}
+
+/* 29/12: o titulo promete 3 precos e no celular o terceiro ficava fora da tela. Os 3 ficam empilhados, todos a vista. */
+@media(max-width:860px){
+.h3{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;overflow:visible;padding-bottom:0}
+.h3 .card{min-width:0;min-height:0}
+.h3 .im{width:104px}
+.h3 .off{width:40px;height:40px;font-size:12px}
+.h3 .cb{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:8px;align-content:center;min-width:0}
+.h3 .cb .lj,.h3 .cb h3{grid-column:1/-1}
+.h3 .cb s{grid-column:1;grid-row:3}.h3 .cb strong{grid-column:1;grid-row:4}
+.h3 .cb .btn{grid-column:2;grid-row:3/5;align-self:center;margin:0;padding:12px 14px}
+.h3 .tempo{display:none}
+}
