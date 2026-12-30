@@ -20,7 +20,7 @@ footer :focus-visible{outline-color:var(--amarelo)}
 .sr input{width:100%;padding:12px 18px;border-radius:99px;border:2.5px solid var(--preto);font-size:16px;background:#fff;color:var(--preto);transition:box-shadow .2s}
 .sr input:focus{outline:0;box-shadow:0 0 0 4px rgba(17,17,17,.18)}
 .tg,.wa{position:relative;overflow:hidden;font-weight:800;padding:12px 20px;border-radius:99px;white-space:nowrap;transition:transform .2s,box-shadow .2s}
-.tg{background:var(--preto);color:var(--amarelo);margin-left:auto}
+.tg{background:linear-gradient(135deg,#1B87C4,#0A659B);color:#fff;margin-left:auto}
 .wa{background:linear-gradient(135deg,#1EBE5D,#0E8A45);color:#fff;margin-left:8px}
 .tg:hover,.wa:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(17,17,17,.25)}
 .tg::after,.wa::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);animation:brilho 4.5s ease-in-out infinite}
